@@ -1,0 +1,15 @@
+const express = require("express");
+const router = express.Router();
+const controller = require("../../controller/employee_controller");
+router.post("/getEmployeeTableList", controller.getEmployeeTableList);
+router.post("/getEmployeeTableById", controller.getEmployeeTableById);
+router.post("/createEmployeeTable", controller.createEmployeeTable);
+router.post("/editEmployeeTable", controller.editEmployeeTable);
+router.post("/deleteEmployeeTable", controller.deleteEmployeeTable);
+router.post("/getDepartmentDropDown", controller.getDepartmentDropDown);
+router.post(
+  "/createEmployeeTableWithContact",
+  controller.createEmployeeTableWithContact
+);
+router.post("/getEmployeeDropDown", controller.getEmployeeDropDown);
+module.exports = router;

@@ -1,0 +1,10 @@
+const express = require("express");
+const router = express.Router();
+const controller = require("../../controller/prefix_controller");
+router.post("/getPrefixTableList", controller.getPrefixTableList);
+router.post("/getPrefixTableById", controller.getPrefixTableById);
+router.post("/createPrefixTable", controller.createPrefixTable);
+router.post("/editPrefixTable", controller.editPrefixTable);
+router.post("/deletePrefixTable", controller.deletePrefixTable);
+router.post("/getPrefixDropdown", controller.getPrefixDropdown);
+module.exports = router;
